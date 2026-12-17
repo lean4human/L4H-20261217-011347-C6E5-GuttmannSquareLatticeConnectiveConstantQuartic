@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011347-C6E5-GuttmannSquareLatticeConnectiveConstantQuartic",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "68d5f7e57cdee2faf682ba6dc2fc32b50714ef584df50984b974075bf60faff4",
+      "source": {
+        "revision": "11af41bb359512341175d5e8b41285e3b27ff2ec",
+        "path": "README.md",
+        "sha256": "82eed97a54422041e427a9655815be6a7d2f7c6f0ca40dae13066d049d2d0fff",
+        "authors": [
+          "Anthony J. Guttmann"
+        ],
+        "locator": "Jacobsen, Scullard, and Guttmann (2016), arXiv version 1, page 2, Section 1, equation (1) and the reciprocal formulation in equation (2).",
+        "prior_credit": "Conway, Enting, and Guttmann documented the reciprocal polynomial as a mnemonic in their 1992 preprint. Guttmann is credited with the historical conjecture in the 2016 paper, which reports numerical evidence against it via transfer-matrix extrapolation."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is the connective constant\n$$\nC_2=\\lim_{n\\to\\infty} f(n)^{1/n}\n$$\nof self-avoiding walks on the full square lattice the unique positive real root of the following equation?\n$$\n13t^4-7t^2-581=0.\n$$\nJacobsen, Scullard, and Guttmann reported $C_2\\approx 2.63815853032790$ by numerical extrapolation in 2016. The conjectured root is approximately $2.63815853034174$. These estimates provide evidence against the equality.",
+          "title": "Guttmann’s quartic conjecture for the square-lattice connective constant",
+          "value": "The proposition states the proposed algebraic value for the growth limit of unrestricted self-avoiding walks on the infinite square lattice. A proof or a disproof settles this exact prediction."
+        },
+        "zh": {
+          "statement": "完整方格上自避行走的连接常数\n$$\nC_2=\\lim_{n\\to\\infty} f(n)^{1/n}\n$$\n是否等于下列方程的唯一正实根？\n$$\n13t^4-7t^2-581=0.\n$$\nJacobsen、Scullard 和 Guttmann 在 2016 年通过数值外推得到 $C_2\\approx 2.63815853032790$。猜想中的根约为 $2.63815853034174$。这些估计为两者不相等提供了数值证据。",
+          "title": "Guttmann 关于方格自避行走连接常数的四次方程猜想",
+          "value": "命题固定无限方格上所有自避行走的增长极限及其猜想代数值。证明或否证都能回答这个精确猜想。"
+        }
+      }
+    }
+  }
 }
